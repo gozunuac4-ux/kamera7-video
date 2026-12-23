@@ -1,0 +1,8 @@
+[
+ {"name":"s1","cam":"k7","dur":11.5,"bucket":{"x":0.3,"z":-7,"tipped":true,"yaw":0.6},"zoom":{"t0":2,"t1":11,"fov":48,"look":[0.3,0.2,-7]}},
+ {"name":"s3","cam":"k4","dur":12.5,"bucket":{"x":0.3,"z":-7,"tipped":false},"deniz":[[0,-0.3,-0.5],[6.5,0.0,-6.35]],"denizFace":3.14159,"torch":true,"crouch":[8,10.6]},
+ {"name":"s4","cam":"k7","dur":6,"bucket":{"x":0.3,"z":-7,"tipped":true,"yaw":0.6},"flicker":{"lamp":1,"t0":0,"t1":6},"zoom":{"t0":0,"t1":6,"fov":40,"look":[0.3,0.15,-7]}},
+ {"name":"s5a","cam":"k4","dur":6,"bucket":{"x":0.3,"z":-7,"tipped":false},"deniz":[[0,0.0,-6.35]],"denizFace":3.14159,"torch":true},
+ {"name":"s5b","cam":"k7","dur":6,"bucket":{"x":0.3,"z":-7,"tipped":true,"yaw":0.6}},
+ {"name":"s7","cam":"k7","dur":9,"bucket":{"x":0.3,"z":-7,"tipAt":5.6,"yaw":0.6},"deniz":[[0,0.6,-14],[5.0,0.25,-7.7]],"denizFace":0,"denizUntil":5.3,"flicker":{"lamp":1,"t0":4.3,"t1":5.2},"blackout":[5.2,5.9]}
+]

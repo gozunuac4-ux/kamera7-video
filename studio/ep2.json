@@ -1,0 +1,15 @@
+[
+ {"kind":"cam","name":"s1","dur":11.5,"fadeIn":0.4,"ov":{"cam":"KAMERA 7","place":"-2. KAT KORİDOR","time":"SALI 23:47:52"},
+  "caps":[{"t":0.4,"l1":"KAMERA 7'DE","l2":"BİR KOVA DEVRİLMİŞ","end":5.8},{"t":6.2,"l1":"AMA BU KAYIT","l2":"YARININ KAYDI","d2":0.9}]},
+ {"kind":"cam","name":"s3","dur":12.5,"ov":{"cam":"KAMERA 4","place":"-2. KAT KORİDOR (KUZEY)","time":"PAZARTESİ 23:49:05"},
+  "rapor":{"t":0.5,"end":7.4,"lines":["23:49  Kamera 7'de kova devrik.","Koridora indim."],"red":1},
+  "caps":[{"t":8.0,"l1":"KOVA YERİNDE","l2":"DİK DURUYOR","d2":0.8}]},
+ {"kind":"cam","name":"s4","dur":6,"ov":{"cam":"KAMERA 7","place":"-2. KAT KORİDOR","time":"SALI 23:50:31"},
+  "caps":[{"t":0.4,"l1":"AMA KAMERA 7'DE","l2":"HÂLÂ DEVRİK","d2":1.2}]},
+ {"kind":"split","dur":6,"parts":[["s5a",{"cam":"KAMERA 4","time":"PAZARTESİ 23:50:37"},"ŞİMDİ"],["s5b",{"cam":"KAMERA 7","time":"SALI 23:50:37"},"YARIN"]]},
+ {"kind":"defter","dur":10,"textAt":4.4,"text":"Yarın kovayı sen devireceksin.","wrap":["Yarın kovayı","sen devireceksin."],"capY":1560,
+  "caps":[{"t":0.4,"l1":"DEFTERİN","l2":"ARKA SAYFASI","end":4.2}]},
+ {"kind":"cam","name":"s7","dur":9,"ov":{"cam":"KAMERA 7","place":"-2. KAT KORİDOR","time":"SALI 23:47:31"},
+  "caps":[{"t":6.1,"l1":"PEKİ","l2":"KİM DEVİRDİ?","d2":0.6}]},
+ {"kind":"end","dur":8.5,"q1":"SEN OLSAN","q2":"KOVAYA DOKUNUR MUYDUN?","opts":[["A","KALDIRIRDIM"],["B","HİÇ DOKUNMAZDIM"]],"next":"BÖLÜM 3: TELSİZ KENDİ AÇILDI"}
+]
