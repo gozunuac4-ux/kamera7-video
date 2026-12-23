@@ -46,6 +46,7 @@ def cam_overlay(d, o, t, x0=64, y0=215, sc=1.0):
     mono_text(d, (x0, y0), o['cam'], int(62 * sc), (235, 240, 235))
     mono_text(d, (x0, y0 + int(74 * sc)), o.get('place', ''), int(36 * sc), (215, 220, 215))
     mono_text(d, (x0, y0 + int(124 * sc)), clock(o['time'], t), int(52 * sc), (235, 240, 235))
+    if o.get('hl') and o['hl'][0] <= t <= o['hl'][1] and int(t * 3) % 2 == 0: d.rectangle((x0 - 16, y0 + int(118 * sc), x0 + 600, y0 + int(190 * sc)), outline=RED, width=6)
     if (t * 2) % 2 < 1.2: d.ellipse((W - 190, y0 + 14, W - 166, y0 + 38), fill=(230, 40, 40))
     mono_text(d, (W - 154, y0 + 6), 'REC', 38, (225, 225, 225))
 
@@ -98,17 +99,17 @@ def defter(t, sh):
     lm = np.asarray(lines, np.float32) / 255 * pa
     base[..., 0] -= lm * 90; base[..., 1] -= lm * 80; base[..., 2] -= lm * 40
     img = Image.fromarray(np.clip(base, 0, 255).astype(np.uint8)); d = ImageDraw.Draw(img)
-    hf = font(HAND, 120); ink = (40, 34, 30)
+    hf = font(HAND, sh.get('handSize', 120)); ink = (40, 34, 30)
     lv = lambda c: tuple(int(v * (0.35 + 0.65 * float(np.asarray(light)[int(cy), int(cx)]) / 255)) for v in c)
-    mono_text(d, (220, 330), 'VARDİYA DEFTERİ – ARKA SAYFA', 34, (120, 110, 92))
-    d.text((220, 500), '21.12  Devir teslime kimse gelmedi.', font=font(HAND, 64), fill=(120, 112, 100))
+    mono_text(d, (220, 330), sh.get('header','VARDİYA DEFTERİ – ARKA SAYFA'), 34, (120, 110, 92))
+    for k, pl in enumerate(sh.get('pre', ['21.12  Devir teslime kimse gelmedi.'])): d.text((220, 500 + k*96), pl, font=font(HAND, 64), fill=(120, 112, 100))
     line = sh['text']; lt = t - sh['textAt']
     if lt > 0:
         n = int(len(line) * min(1, lt / 2.2))
-        parts = sh.get('wrap', [line]); y = 700; used = 0
+        parts = sh.get('wrap', [line]); y = sh.get('textY', 700); used = 0
         for p in parts:
             seg = p[:max(0, n - used)]; used += len(p) + 1
-            d.text((220, y), seg, font=hf, fill=ink); y += 150
+            d.text((220, y), seg, font=hf, fill=(150, 25, 20) if (sh.get('redLast') and p is parts[-1]) else ink); y += int(sh.get('handSize', 120) * 1.25)
         if lt > 2.4:
             w = d.textlength(parts[-1], font=hf); d.line((220, y - 10, 220 + w, y - 10), fill=(160, 28, 22), width=7)
     return img
@@ -121,12 +122,12 @@ def endcard(t, sh):
         s2 = sh['q2']; f2 = font(BOLD, 104); w = d.textlength(s2, font=f2); x = (W - w) / 2
         d.rectangle((x - 20, y + 140, x + w + 20, y + 262), fill=RED); d.text((x, y + 128), s2, font=f2, fill=WHITE)
     if t > 1.4:
-        for k, (lab, txt) in enumerate(sh['opts']):
+        for k, (lab, txt) in enumerate(sh.get('opts', [])):
             yy = y + 330 + k * 120
             d.rounded_rectangle((210, yy, W - 210, yy + 96), 10, outline=(220, 220, 220), width=3)
             d.rectangle((210, yy, 290, yy + 96), fill=RED); d.text((236, yy + 8), lab, font=font(BOLD, 70), fill=WHITE)
             d.text((320, yy + 10), txt, font=font(BOLD, 68), fill=WHITE)
-        fs = font(SEMI, 44); s = 'Yorumlara yaz'; w = d.textlength(s, font=fs); d.text(((W - w) / 2, y + 590), s, font=fs, fill=(200, 200, 200))
+        fs = font(SEMI, 44); s = sh.get('cta', 'Yorumlara yaz'); w = d.textlength(s, font=fs); d.text(((W - w) / 2, y + 590), s, font=fs, fill=(200, 200, 200))
     if t > 2.2:
         a = min(1, (t - 2.2) / 0.6)
         mono_text(d, (W / 2 - 165, y + 700), 'KAMERA 7', 66, tuple(int(235 * a) for _ in range(3)))

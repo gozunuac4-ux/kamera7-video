@@ -1,0 +1,8 @@
+[
+ {"kind":"defter","dur":7.5,"fadeIn":0.3,"header":"VARDİYA DEFTERİ – SAYFA 1","pre":["1. 22.00'de kapıları kilitle.","2. Asansör kendi gelirse sakın binme."],"textAt":2.6,"textY":760,
+  "text":"3. Kamera 7'de birini görürsen telsizi açma. SAATİNE BAK.","wrap":["3. Kamera 7'de birini","görürsen telsizi açma.","SAATİNE BAK."],"redLast":true,"handSize":88,"capY":1560,
+  "caps":[{"t":0.3,"l1":"DEFTERDEKİ","l2":"3. KURAL"}]},
+ {"kind":"cam","name":"k3a","dur":8,"ov":{"cam":"KAMERA 7","place":"-2. KAT KORİDOR","time":"SALI 03:16:58","hl":[4.2,8]},
+  "caps":[{"t":0.3,"l1":"KAMERA 7'DE","l2":"BİRİ VAR","end":4.0},{"t":4.2,"l1":"TELSİZE DOKUNMA","l2":"SAATİNE BAK","d2":0.9}]},
+ {"kind":"end","dur":6,"q1":"SENCE NEDEN","q2":"SAAT?","cta":"Teorini yorumlara yaz","next":"HER GÜN YENİ KAYIT"}
+]
