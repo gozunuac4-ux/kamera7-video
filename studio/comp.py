@@ -114,6 +114,40 @@ def defter(t, sh):
             w = d.textlength(parts[-1], font=hf); d.line((220, y - 10, 220 + w, y - 10), fill=(160, 28, 22), width=7)
     return img
 
+
+def radio(t, sh):
+    img = Image.new('RGB', (W, H), (6, 8, 7)); d = ImageDraw.Draw(img)
+    # device body
+    d.rounded_rectangle((170, 420, W - 170, 1380), 40, fill=(28, 30, 28), outline=(70, 74, 70), width=4)
+    d.rectangle((520, 250, 560, 420), fill=(30, 32, 30))  # antenna
+    # grille
+    for yy in range(980, 1330, 26):
+        for xx in range(230, W - 230, 26): d.ellipse((xx, yy, xx + 10, yy + 10), fill=(12, 13, 12))
+    # display
+    d.rounded_rectangle((240, 500, W - 240, 900), 16, fill=(18, 34, 22), outline=(60, 90, 66), width=3)
+    talking = any(a <= t <= b for a, b in sh.get('talk', []))
+    on = t >= sh.get('onAt', 0)
+    gc = (120, 235, 150) if on else (40, 60, 45)
+    mono_text(d, (275, 525), 'KANAL 07', 54, gc)
+    mono_text(d, (W - 410, 525), 'RX' if talking and int(t * 4) % 2 else '  ', 54, (235, 80, 70))
+    # waveform bars
+    rs = np.random.default_rng(int(t * 24))
+    for k in range(22):
+        x = 275 + k * 24; amp = (rs.random() * 120 + 10) if talking else (rs.random() * 8 + 2 if on else 0)
+        d.rectangle((x, 760 - amp / 2, x + 14, 760 + amp / 2), fill=gc)
+    mono_text(d, (275, 840), sh.get('freq', '446.0875 MHz'), 34, gc)
+    # glow when talking
+    if talking:
+        glow = Image.new('L', (W, H), 0); ImageDraw.Draw(glow).rounded_rectangle((220, 480, W - 220, 920), 30, fill=60)
+        glow = glow.resize((W // 4, H // 4)).filter(ImageFilter.GaussianBlur(10)).resize((W, H))
+        img = Image.composite(Image.new('RGB', (W, H), (80, 200, 110)), img, glow)
+    return grade_soft(img, t)
+
+def grade_soft(img, t):
+    a = np.asarray(img, np.int16)
+    n = (NOISE[int(t * 24) % 8] * 0.6).astype(np.int16)[..., None]
+    return Image.fromarray(np.clip(a + n, 0, 255).astype(np.uint8))
+
 def endcard(t, sh):
     img = Image.new('RGB', (W, H), (22, 22, 22)); d = ImageDraw.Draw(img)
     f1 = font(BOLD, 110); y = 640
@@ -156,6 +190,8 @@ for sh in ep:
             ImageDraw.Draw(img).rectangle((0, 950, W, 970), fill=(0, 0, 0))
         elif sh['kind'] == 'defter':
             img = defter(t, sh)
+        elif sh['kind'] == 'radio':
+            img = radio(t, sh)
         else:
             img = endcard(t, sh)
         for c in sh.get('caps', []): caption(img, c, t, sh.get('capY', 1190))

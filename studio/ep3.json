@@ -1,0 +1,11 @@
+[
+ {"kind":"split","dur":6.5,"fadeIn":0.3,"parts":[["t1a",{"cam":"KAMERA 4","time":"PAZARTESİ 02:51:10"},"BUGÜN"],["t1b",{"cam":"KAMERA 7","time":"SALI 02:51:10"},"YARIN"]]},
+ {"kind":"radio","dur":7.5,"onAt":0.5,"talk":[[1.0,3.0],[3.6,5.6]],"capY":1480,
+  "caps":[{"t":1.0,"l1":"KAMERA","l2":"BOZUK DEĞİL","d2":0.3,"end":3.4},{"t":3.6,"l1":"SAAT DE","l2":"BOZUK DEĞİL","d2":0.3}]},
+ {"kind":"cam","name":"t3","dur":7.5,"ov":{"cam":"KAMERA 4","place":"-2. KAT KORİDOR (KUZEY)","time":"PAZARTESİ 02:52:03"},
+  "rapor":{"t":0.5,"lines":["02:52  Telsize dokunmadım.","Kendisi açıldı."],"red":1}},
+ {"kind":"cam","name":"t4","dur":8,"ov":{"cam":"KAMERA 7","place":"-2. KAT KORİDOR","time":"SALI 02:52:20"},
+  "caps":[{"t":4.5,"l1":"YARINKİ DENİZ","l2":"KAMERAYA BAKIYOR","d2":0.8}]},
+ {"kind":"radio","dur":5.5,"onAt":0,"talk":[[0.8,2.6]],"capY":1480,"caps":[{"t":0.8,"l1":"SENİ","l2":"DUYABİLİYORUM","d2":0.5}]},
+ {"kind":"end","dur":8,"q1":"TELSİZ ÇAĞIRIYOR","q2":"CEVAP VERİR MİYDİN?","opts":[["A","CEVAP VERİRDİM"],["B","TELSİZİ KAPATIRDIM"]],"cta":"A mı B mi? En çok oy alan olacak","next":"BÖLÜM 4: O BENİM"}
+]

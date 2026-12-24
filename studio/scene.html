@@ -112,18 +112,18 @@ function makeFigure(){
   const refl = new THREE.MeshStandardMaterial({color:0xffffff, emissive:0xdfe8e0, emissiveIntensity:0.12, roughness:0.3});
   const parts = {};
   const hip = new THREE.Group(); hip.position.y = 0.95; f.add(hip); parts.hip = hip;
-  const torso = new THREE.Mesh(new THREE.BoxGeometry(0.42,0.58,0.24), dark); torso.position.y = 0.32; hip.add(torso);
-  const v = new THREE.Mesh(new THREE.BoxGeometry(0.44,0.5,0.26), vest); v.position.y = 0.3; hip.add(v);
-  for (const y of [0.18, 0.38]){ for (const zz of [0.131,-0.131]){ const s=new THREE.Mesh(new THREE.BoxGeometry(0.445,0.045,0.005), refl); s.position.set(0,y,zz); hip.add(s);} }
-  for (const x of [-0.11,0.11]) for (const zz of [0.131,-0.131]) { const s=new THREE.Mesh(new THREE.BoxGeometry(0.045,0.5,0.005), refl); s.position.set(x,0.3,zz); hip.add(s); }
+  const torso = new THREE.Mesh(new THREE.CapsuleGeometry(0.17,0.34,6,12), dark); torso.scale.set(1.15,1,0.72); torso.position.y = 0.3; hip.add(torso);
+  const v = new THREE.Mesh(new THREE.CapsuleGeometry(0.18,0.28,6,12), vest); v.scale.set(1.15,1,0.76); v.position.y = 0.28; hip.add(v);
+  for (const y of [0.14, 0.33]) { const s=new THREE.Mesh(new THREE.CylinderGeometry(0.212,0.212,0.04,20,1,true), refl); s.scale.set(1.0,1,0.66); s.position.y=y; hip.add(s); }
+  for (const x of [-0.09,0.09]) { const s=new THREE.Mesh(new THREE.BoxGeometry(0.04,0.46,0.005), refl); s.position.set(x,0.33,0.142); hip.add(s); }
   const neck = new THREE.Mesh(new THREE.CylinderGeometry(0.05,0.06,0.08,10), skin); neck.position.y=0.65; hip.add(neck);
   const head = new THREE.Mesh(new THREE.SphereGeometry(0.11,20,16), skin); head.scale.set(1,1.12,1.05); head.position.y=0.78; hip.add(head);
   const cap = new THREE.Mesh(new THREE.SphereGeometry(0.118,20,12,0,Math.PI*2,0,Math.PI/2), dark); cap.position.y=0.8; hip.add(cap);
   const brim = new THREE.Mesh(new THREE.BoxGeometry(0.2,0.015,0.12), dark); brim.position.set(0,0.8,0.11); hip.add(brim);
   parts.head = head;
-  function limb(len, w, m){ const g=new THREE.Group(); const b=new THREE.Mesh(new THREE.BoxGeometry(w,len,w), m); b.position.y=-len/2; b.castShadow=true; g.add(b); return g; }
-  parts.lArm = limb(0.6,0.09,dark); parts.lArm.position.set(-0.26,0.58,0); hip.add(parts.lArm);
-  parts.rArm = limb(0.6,0.09,dark); parts.rArm.position.set(0.26,0.58,0); hip.add(parts.rArm);
+  function limb(len, w, m){ const g=new THREE.Group(); const b=new THREE.Mesh(new THREE.CapsuleGeometry(w/2,len-w,4,10), m); b.position.y=-len/2; b.castShadow=true; g.add(b); return g; }
+  parts.lArm = limb(0.6,0.09,dark); parts.lArm.position.set(-0.235,0.56,0); hip.add(parts.lArm);
+  parts.rArm = limb(0.6,0.09,dark); parts.rArm.position.set(0.235,0.56,0); hip.add(parts.rArm);
   parts.lLeg = limb(0.93,0.13,dark); parts.lLeg.position.set(-0.1,0,0); hip.add(parts.lLeg);
   parts.rLeg = limb(0.93,0.13,dark); parts.rLeg.position.set(0.1,0,0); hip.add(parts.rLeg);
   for (const lg of [parts.lLeg, parts.rLeg]) { const sh=new THREE.Mesh(new THREE.BoxGeometry(0.14,0.08,0.26), mat({color:0x111111})); sh.position.set(0,-0.92,0.05); lg.add(sh); }

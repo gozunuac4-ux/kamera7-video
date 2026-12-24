@@ -46,10 +46,18 @@ for e in sp.get('sfx', []):
     elif k == 'buzz': add(buzz(e['d']), e['t'], e.get('g', 0.5))
     elif k == 'whoosh': add(whoosh(), e['t'], e.get('g', 0.4))
 voice = np.zeros(N)
-for name, at in sp['voice']:
+for ent in sp['voice']:
+    name, at = ent[0], ent[1]; isradio = len(ent) > 2 and ent[2] == 'radio'
     v, sr = sf.read(f'/tmp/v/{name}.wav'); v = v if v.ndim == 1 else v.mean(1)
     if sr != SR: v = resample_poly(v, SR, sr)
-    v = v / np.abs(v).max() * 0.8; i0 = int(at * SR); L = min(len(v), N - i0); voice[i0:i0 + L] += v[:L]
+    v = v / np.abs(v).max() * 0.8
+    if isradio:
+        v = bp(v, 350, 3200); v = np.tanh(v * 4) * 0.5
+        st = bp(rng.normal(0, 1, len(v) + SR), 1000, 6000) * 0.06
+        pre = bp(rng.normal(0, 1, int(0.25 * SR)), 800, 7000) * 0.5 * np.linspace(1, 0.3, int(0.25 * SR))
+        v = np.concatenate([pre, v]) + st[:len(v) + len(pre)]; at = at - 0.25
+        v = v / np.abs(v).max() * 0.75
+    i0 = int(at * SR); L = min(len(v), N - i0); voice[i0:i0 + L] += v[:L]
 # ducking envelope
 env = lp(np.abs(voice), 8); duck = 1 - 0.65 * np.clip(env / 0.05, 0, 1)
 mix = (mus + 0.6 * sfx) * duck + voice
