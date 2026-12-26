@@ -131,7 +131,7 @@ function makeFigure(){
   f.userData.parts = parts; return f;
 }
 const deniz = makeFigure(); scene.add(deniz);
-window.__hide=(spec,t)=>spec.denizUntil!=null && t>spec.denizUntil;
+window.__hide=(spec,t)=>(spec.denizUntil!=null && t>spec.denizUntil) || (spec.denizFrom!=null && t<spec.denizFrom);
 const torch = new THREE.SpotLight(0xffffff, 0, 8, 0.35, 0.6, 1.5); torch.castShadow=true; scene.add(torch, torch.target);
 
 // ---------- camera ----------
@@ -140,6 +140,7 @@ const CAMS = {
   k7:  {pos:[-0.95, 2.45, 0.6], look:[0.15, 0.55, -9]},
   k4:  {pos:[0.95, 2.45, -13.0], look:[-0.1, 0.35, -3]},   // same corridor, opposite end, looking back
   k7close: {pos:[-0.7, 2.2, -3.5], look:[0.1, 0.2, -8.2]},
+  k3: {pos:[0.6, 2.3, 0.6], look:[-0.15, 0.6, -12]},
 };
 
 function lerp(a,b,t){return a+(b-a)*t;}

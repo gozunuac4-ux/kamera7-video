@@ -1,0 +1,5 @@
+[
+ {"kind":"cam","name":"u1","dur":15,"fadeIn":0.3,"ov":{"cam":"KAMERA 3","place":"-1. KAT KORİDOR","time":"CUMARTESİ 03:04:11"},
+  "caps":[{"t":0.3,"l1":"BU KAYDA","l2":"İYİ BAK","d2":0.4,"end":4.2},{"t":4.5,"l1":"NE","l2":"DEĞİŞTİ?","d2":0.4,"end":10.8},{"t":11.2,"l1":"ORADA","l2":"BİRİ VAR","d2":0.8}]},
+ {"kind":"end","dur":5.5,"q1":"KAÇINCI SANİYEDE","q2":"GÖRDÜN?","cta":"Saniyesini yorumlara yaz","next":"HER GÜN YENİ KAYIT"}
+]
