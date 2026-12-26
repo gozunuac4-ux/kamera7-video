@@ -1,0 +1,11 @@
+[
+ {"kind":"cam","name":"w1","dur":12,"fadeIn":0.3,"ov":{"cam":"KAMERA 7","place":"-2. KAT KORİDOR","time":"PAZAR 03:17:05"},
+  "caps":[{"t":0.4,"l1":"KAMERA 7'DE","l2":"BİRİ VAR","d2":0.5,"end":5.5}],
+  "rapor":{"t":7.6,"lines":["03:17  Yüz taraması...","EŞLEŞME: DENİZ A."],"red":1}},
+ {"kind":"radio","dur":6,"onAt":0.3,"talk":[[1.0,3.0]],"capY":1480,"caps":[{"t":1.0,"l1":"KORKMA","l2":"O BENİM","d2":0.6}]},
+ {"kind":"cam","name":"w3","dur":7,"ov":{"cam":"KAMERA 4","place":"-2. KAT KORİDOR (KUZEY)","time":"CUMARTESİ 03:17:40"},
+  "caps":[{"t":0.8,"l1":"AMA BEN","l2":"BURADAYIM","d2":0.7,"end":4.2},{"t":4.4,"l1":"KAMERA 4","l2":"BUGÜN","d2":0.3}]},
+ {"kind":"cam","name":"w4","dur":5,"ov":{"cam":"KAMERA 7","place":"-2. KAT KORİDOR","time":"PAZAR 03:17:52"},
+  "caps":[{"t":0.3,"l1":"KALAN SÜRE","l2":"23:59:59","d2":0.5}]},
+ {"kind":"end","dur":8,"q1":"YARINKİ DENİZ KAPIDA","q2":"KAPIYI AÇAR MIYDIN?","opts":[["A","KAPIYI ŞİMDİ AÇ"],["B","KAYNAKLA KAPAT"]],"cta":"Yoruma A ya da B yaz. En çok oy alan yarın olacak","next":"TAKİP ET · BÖLÜM 5 YARIN"}
+]
