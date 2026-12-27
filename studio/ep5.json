@@ -1,0 +1,11 @@
+[
+ {"kind":"cam","name":"r1","dur":9,"fadeIn":0.3,"ov":{"cam":"KAMERA 4","place":"-2. KAT KORİDOR (KUZEY)","time":"CUMARTESİ 03:18:02"},
+  "caps":[{"t":0.4,"l1":"KARARI VERDİM","l2":"KAPIYI AÇTIM","d2":1.3,"end":5.0}],
+  "rapor":{"t":5.3,"lines":["03:18  Kapıyı açtım.","Kimse yoktu."],"red":1}},
+ {"kind":"cam","name":"r2","dur":8,"ov":{"cam":"KAMERA 7","place":"-2. KAT KORİDOR","time":"PAZAR 03:18:10"},
+  "caps":[{"t":0.4,"l1":"KAMERA 7","l2":"BOŞ","d2":0.4,"end":4.3},{"t":4.7,"l1":"BİR SANİYE","l2":"ÖNCESİNE KADAR","d2":0.3}]},
+ {"kind":"defter","dur":9,"textAt":3.6,"text":"Kapıyı açtın. Artık iki kişiyiz.","wrap":["Kapıyı açtın.","Artık iki kişiyiz."],"capY":1560,
+  "caps":[{"t":0.4,"l1":"DEFTERDE","l2":"YENİ SATIR","end":3.4}]},
+ {"kind":"radio","dur":5,"onAt":0.2,"talk":[[0.8,2.3]],"capY":1480,"caps":[{"t":0.8,"l1":"ARKANA","l2":"BAKMA","d2":0.6}]},
+ {"kind":"end","dur":8,"q1":"TELSİZ: ARKANA BAKMA","q2":"ARKANA BAKAR MIYDIN?","opts":[["A","ARKAMA BAKARDIM"],["B","TELSİZİ DİNLERDİM"]],"cta":"Yoruma A ya da B yaz. En çok oy alan yarın olacak","next":"TAKİP ET · BÖLÜM 6 YARIN"}
+]

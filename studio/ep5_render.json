@@ -1,0 +1,4 @@
+[
+ {"name":"r1","cam":"k4","dur":9,"deniz":[[0,-0.3,-1.0],[7.5,-0.1,-8.5]],"denizFace":3.14159,"torch":true},
+ {"name":"r2","cam":"k7","dur":8,"deniz":[[0,0.0,-9.0]],"denizFace":0,"denizFrom":4.6,"flicker":{"lamp":2,"t0":3.9,"t1":4.7},"zoom":{"t0":5,"t1":7.8,"fov":26,"look":[0.0,1.4,-9.0]}}
+]
