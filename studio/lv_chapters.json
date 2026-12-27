@@ -1,0 +1,93 @@
+[
+{
+"k": "intro",
+"path": "/tmp/v/lv_intro.mp4",
+"name": "Giriş",
+"ts": "0:00",
+"dur": 23.0
+},
+{
+"k": "f",
+"path": "/home/user/kamera7-video/k7-01-fragman.mp4",
+"name": "Fragman: Bu kayıt henüz çekilmedi",
+"ts": "0:23",
+"dur": 37.5
+},
+{
+"k": "k1",
+"path": "/home/user/kamera7-video/k7-02-kural1.mp4",
+"name": "Kural 1: Kapıları kilitle",
+"ts": "1:00",
+"dur": 19.4
+},
+{
+"k": "b1",
+"path": "/home/user/kamera7-video/k7-03-bolum1.mp4",
+"name": "Bölüm 1: Asansör kendi geldi",
+"ts": "1:19",
+"dur": 69.0
+},
+{
+"k": "t",
+"path": "/home/user/kamera7-video/k7-04-tunel.mp4",
+"name": "Tünelin çıkışı yok",
+"ts": "2:28",
+"dur": 19.6
+},
+{
+"k": "d",
+"path": "/home/user/kamera7-video/k7-05-depo.mp4",
+"name": "Depoda ne değişti?",
+"ts": "2:48",
+"dur": 19.066667
+},
+{
+"k": "k3",
+"path": "/home/user/kamera7-video/k7-07-kural3.mp4",
+"name": "Kural 3: Telsizi açma",
+"ts": "3:07",
+"dur": 21.5
+},
+{
+"k": "b2",
+"path": "/home/user/kamera7-video/k7-06-bolum2.mp4",
+"name": "Bölüm 2: Kova devrik",
+"ts": "3:29",
+"dur": 63.5
+},
+{
+"k": "b3",
+"path": "/home/user/kamera7-video/k7-08-bolum3.mp4",
+"name": "Bölüm 3: Telsiz kendi açıldı",
+"ts": "4:32",
+"dur": 43.0
+},
+{
+"k": "bul",
+"path": "/home/user/kamera7-video/k7-09-bul-kamera3.mp4",
+"name": "Koridorda ne değişti?",
+"ts": "5:15",
+"dur": 20.5
+},
+{
+"k": "b4",
+"path": "/home/user/kamera7-video/k7-10-bolum4.mp4",
+"name": "Bölüm 4: O benim",
+"ts": "5:36",
+"dur": 38.0
+},
+{
+"k": "b5",
+"path": "/home/user/kamera7-video/k7-11-bolum5.mp4",
+"name": "Bölüm 5: Kapıyı açtım",
+"ts": "6:14",
+"dur": 39.0
+},
+{
+"k": "outro",
+"path": "/tmp/v/lv_outro.mp4",
+"name": "Kapanış",
+"ts": "6:53",
+"dur": 17.0
+}
+]

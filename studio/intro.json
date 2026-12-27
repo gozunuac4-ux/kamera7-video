@@ -1,0 +1,4 @@
+[{"kind":"cam","name":"u1","dur":15,"fadeIn":0.8,"ov":{"cam":"KAMERA 3","place":"-1. KAT KORİDOR","time":"CUMARTESİ 03:04:11"},
+  "caps":[{"t":4.3,"l1":"12 KAMERA","l2":"BİRİ YARINI GÖSTERİYOR","d2":5.4,"end":14.6}]},
+ {"kind":"cam","name":"r2","dur":8,"ov":{"cam":"KAMERA 7","place":"-2. KAT KORİDOR","time":"PAZAR 03:18:10"},
+  "caps":[{"t":0.6,"l1":"İLK HAFTA","l2":"TÜM KAYITLAR","d2":0.4}]}]

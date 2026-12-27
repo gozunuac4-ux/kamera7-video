@@ -1,0 +1,4 @@
+[{"kind":"cam","name":"w4","dur":5,"ov":{"cam":"KAMERA 7","place":"-2. KAT KORİDOR","time":"PAZAR 03:17:52"},
+  "caps":[{"t":0.3,"l1":"KALAN SÜRE","l2":"23:59:59","d2":0.3}]},
+ {"kind":"cam","name":"w1","dur":12,"ov":{"cam":"KAMERA 7","place":"-2. KAT KORİDOR","time":"PAZAR 03:17:05"},
+  "caps":[{"t":7.3,"l1":"ABONE OL","l2":"HER AKŞAM YENİ KAYIT","d2":0.5}]}]
