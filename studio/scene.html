@@ -131,6 +131,7 @@ function makeFigure(){
   f.userData.parts = parts; return f;
 }
 const deniz = makeFigure(); scene.add(deniz);
+const deniz2 = makeFigure(); scene.add(deniz2); deniz2.visible=false;
 window.__hide=(spec,t)=>(spec.denizUntil!=null && t>spec.denizUntil) || (spec.denizFrom!=null && t<spec.denizFrom);
 const torch = new THREE.SpotLight(0xffffff, 0, 8, 0.35, 0.6, 1.5); torch.castShadow=true; scene.add(torch, torch.target);
 
@@ -178,6 +179,9 @@ window.renderFrame = (spec, t) => {
     if (spec.crouch && t>=spec.crouch[0] && t<=spec.crouch[1]) { const u=Math.sin(Math.PI*(t-spec.crouch[0])/(spec.crouch[1]-spec.crouch[0])); P.hip.rotation.x = 0.7*u; P.rArm.rotation.x = -1.1*u; P.hip.position.y = 0.95-0.15*u; } else P.hip.rotation.x = 0;
     if (spec.torch) { torch.intensity = 14; torch.position.set(p.x+0.25*Math.sin(face), 1.2, p.z+0.25*Math.cos(face)); torch.target.position.set(p.x+3*Math.sin(face), 0, p.z+3*Math.cos(face)); } else torch.intensity=0;
   } else torch.intensity = 0;
+  // second figure: deniz2 [x,z,face,from,until]
+  const d2=spec.deniz2; deniz2.visible = !!d2 && t>=(d2[3]??0) && t<(d2[4]??1e9);
+  if (d2) { deniz2.position.set(d2[0],0,d2[1]); deniz2.rotation.y=d2[2]; }
   // lamps / flicker
   lamps.forEach((lp,i)=>{ let on = 1;
     if (spec.off && spec.off.some(o => i>=o.from && t>=o.t)) on = 0;

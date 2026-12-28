@@ -1,0 +1,10 @@
+[
+ {"kind":"cam","name":"x1","dur":9,"fadeIn":0.3,"ov":{"cam":"KAMERA 4","place":"-2. KAT KORİDOR (KUZEY)","time":"PAZARTESİ 03:19:02"},
+  "caps":[{"t":0.4,"l1":"ARKAMA","l2":"BAKMADIM","d2":0.5,"end":4.2},{"t":4.7,"l1":"AMA KAMERA 4","l2":"GÖRDÜ","d2":1.4}]},
+ {"kind":"radio","dur":5,"onAt":0.2,"talk":[[0.7,3.2]],"capY":1480,"caps":[{"t":0.7,"l1":"KIPIRDAMA","l2":"NEFESİNİ TUT","d2":1.0}]},
+ {"kind":"cam","name":"x2","dur":7,"ov":{"cam":"KAMERA 7","place":"-2. KAT KORİDOR","time":"SALI 03:19:20"},
+  "caps":[{"t":0.5,"l1":"YARIN DA","l2":"ARKAMDA","d2":2.0}]},
+ {"kind":"cam","name":"x3","dur":6,"ov":{"cam":"KAMERA 4","place":"-2. KAT KORİDOR (KUZEY)","time":"PAZARTESİ 03:19:41"},
+  "caps":[{"t":3.6,"l1":"GİTTİ","l2":"AMA NEREYE?","d2":0.8}]},
+ {"kind":"end","dur":8,"q1":"ARKANDAKİ GİTTİ","q2":"PEŞİNDEN GİDER MİYDİN?","opts":[["A","PEŞİNDEN GİDERDİM"],["B","KULÜBEYE KAPANIRDIM"]],"cta":"Yoruma A ya da B yaz. En çok oy alan yarın olacak","next":"TAKİP ET · BÖLÜM 7 YARIN"}
+]

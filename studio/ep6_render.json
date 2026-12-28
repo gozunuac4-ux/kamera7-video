@@ -1,0 +1,5 @@
+[
+ {"name":"x1","cam":"k4","dur":9,"deniz":[[0,-0.1,-8.5]],"denizFace":3.14159,"torch":true,"deniz2":[0.3,-7.0,3.14159,4.2],"flicker":{"lamp":1,"t0":3.6,"t1":4.4}},
+ {"name":"x2","cam":"k7","dur":7,"deniz":[[0,0.2,-8.0]],"denizFace":0,"deniz2":[0.2,-9.3,0],"zoom":{"t0":2,"t1":6.5,"fov":24,"look":[0.2,1.3,-8.6]}},
+ {"name":"x3","cam":"k4","dur":6,"deniz":[[0,-0.1,-8.5]],"denizFace":3.14159,"torch":true,"deniz2":[0.3,-7.0,3.14159,0,3.2],"blackout":[3.0,3.4]}
+]
