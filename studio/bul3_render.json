@@ -1,0 +1,2 @@
+[{"name":"v1","cam":"k4","dur":15,"bucket":{"x":0.3,"z":-7,"tipAt":7.6,"yaw":0.6},"deniz":[[0,-0.6,-4.5]],"denizFace":3.14159,"denizFrom":6.3,"denizUntil":6.75,
+  "flicker":{"lamp":1,"t0":5.9,"t1":7.0},"blackout":[7.3,7.8],"zoom":{"t0":10.5,"t1":14,"fov":24,"look":[0.3,0.2,-7]}}]

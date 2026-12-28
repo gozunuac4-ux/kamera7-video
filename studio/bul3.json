@@ -1,0 +1,5 @@
+[
+ {"kind":"cam","name":"v1","dur":15,"fadeIn":0.3,"ov":{"cam":"KAMERA 4","place":"-2. KAT KORİDOR (KUZEY)","time":"PAZARTESİ 02:41:07"},
+  "caps":[{"t":0.3,"l1":"KOVAYA","l2":"İYİ BAK","d2":0.4,"end":5.6},{"t":8.2,"l1":"KİMSE","l2":"DOKUNMADI","d2":0.6,"end":10.6},{"t":10.9,"l1":"PEKİ NASIL","l2":"DEVRİLDİ?","d2":0.6}]},
+ {"kind":"end","dur":5.5,"q1":"KAYITTA BİRİ DAHA VAR","q2":"SEN GÖRDÜN MÜ?","cta":"Gördüysen saniyesini yorumlara yaz","next":"HER GÜN YENİ KAYIT"}
+]
