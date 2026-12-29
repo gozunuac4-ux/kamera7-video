@@ -21,9 +21,13 @@ def mono_text(d, xy, s, size, fill):
             w = d.textlength('I', font=f); r = max(2, size // 14)
             cx = x + w / 2; top = y + d.textbbox((0, 0), 'I', font=f)[1]
             d.ellipse((cx - r, top - 3 * r, cx + r, top - r), fill=fill)
+        elif ch == 'Ş':
+            d.text((x, y), 'S', font=f, fill=fill)
+            w = d.textlength('S', font=f); bb = d.textbbox((x, y), 'S', font=f); r = max(2, size // 12)
+            cx = x + w / 2; d.line((cx, bb[3], cx - r * 0.6, bb[3] + 2 * r), fill=fill, width=max(2, size // 16))
         else:
             d.text((x, y), ch, font=f, fill=fill)
-        x += d.textlength(ch if ch != 'İ' else 'I', font=f)
+        x += d.textlength({'İ': 'I', 'Ş': 'S'}.get(ch, ch), font=f)
 
 yy, xx = np.mgrid[0:H, 0:W]
 VIG = np.clip(1 - 0.55 * (((xx - W / 2) / (W / 2)) ** 2 + ((yy - H / 2) / (H / 2)) ** 2) / 2, 0.35, 1).astype(np.float32)

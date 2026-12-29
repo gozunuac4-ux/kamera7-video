@@ -1,0 +1,5 @@
+[
+ {"kind":"cam","name":"y1","dur":15,"fadeIn":0.3,"ov":{"cam":"KAMERA 7","place":"-2. KAT KORİDOR","time":"SALI 01:12:40"},
+  "caps":[{"t":0.3,"l1":"KORİDORDA","l2":"KAÇ KİŞİ VAR?","d2":0.4,"end":6.5},{"t":9.4,"l1":"SAYMAYA","l2":"DEVAM ET","d2":0.4,"end":14.5}]},
+ {"kind":"end","dur":5.5,"q1":"KAÇ KİŞİ","q2":"SAYDIN?","cta":"Sayını yorumlara yaz, cevap yarın","next":"HER GÜN YENİ KAYIT"}
+]

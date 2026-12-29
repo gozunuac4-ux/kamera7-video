@@ -1,0 +1,11 @@
+[
+ {"kind":"cam","name":"z1","dur":9,"fadeIn":0.3,"ov":{"cam":"KAMERA 7","place":"-2. KAT KORİDOR","time":"ÇARŞAMBA 03:24:02"},
+  "caps":[{"t":0.4,"l1":"PEŞİNDEN","l2":"GİTTİM","d2":0.6,"end":4.6}],
+  "rapor":{"t":4.9,"lines":["03:24  Koridorun sonu.","Kimse yok."],"red":1}},
+ {"kind":"cam","name":"z2","dur":8,"ov":{"cam":"KAMERA 4","place":"-2. KAT KORİDOR (KUZEY)","time":"SALI 03:24:30"},
+  "caps":[{"t":4.2,"l1":"KAMERANIN","l2":"DİBİNDE","d2":0.6}]},
+ {"kind":"radio","dur":5,"onAt":0.2,"talk":[[0.7,3.0]],"capY":1480,"caps":[{"t":0.7,"l1":"GERİ DÖN","l2":"DEFTERİ OKU","d2":1.0}]},
+ {"kind":"defter","dur":10,"textAt":3.4,"text":"Peşimden geleceğini biliyordum. Ben de gelmiştim.","wrap":["Peşimden geleceğini","biliyordum.","Ben de gelmiştim."],"capY":1560,
+  "caps":[{"t":0.4,"l1":"DEFTERDE","l2":"YENİ SATIR","end":3.2}]},
+ {"kind":"end","dur":8,"q1":"DEFTERİ KİM YAZIYOR?","q2":"DEFTERİ YAKAR MIYDIN?","opts":[["A","YAKARDIM"],["B","OKUMAYA DEVAM EDERDİM"]],"cta":"Yoruma A ya da B yaz. En çok oy alan yarın olacak","next":"TAKİP ET · BÖLÜM 8 YARIN"}
+]
