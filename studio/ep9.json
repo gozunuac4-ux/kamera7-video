@@ -1,0 +1,9 @@
+[
+ {"kind":"cam","name":"m1","dur":8,"fadeIn":0.3,"ov":{"cam":"KAMERA 4","place":"-2. KAT KORİDOR (KUZEY)","time":"PERŞEMBE 03:33:00"},
+  "caps":[{"t":0.4,"l1":"ASANSÖR GELDİ","l2":"BİNMEDİM","d2":3.2,"end":4.6}],
+  "rapor":{"t":4.8,"lines":["03:33  Merdivenden indim.","Kamera 7'ye baktım."],"red":1}},
+ {"kind":"cam","name":"m2","dur":8,"ov":{"cam":"KAMERA 7","place":"-2. KAT KORİDOR","time":"CUMA 01.01 03:33:20"},
+  "caps":[{"t":0.4,"l1":"YENİ YILIN","l2":"İLK GECESİ","d2":0.6,"end":2.4},{"t":3.0,"l1":"KAYITTA","l2":"İKİ KİŞİ VAR","d2":0.8}]},
+ {"kind":"radio","dur":5,"onAt":0.2,"talk":[[0.8,2.6]],"capY":1480,"caps":[{"t":0.8,"l1":"MUTLU YILLAR","l2":"DENİZ","d2":0.8}]},
+ {"kind":"end","dur":8,"q1":"YENİ YILDA DA","q2":"KAMERA 7'Yİ İZLER MİYDİN?","opts":[["A","KAMERAYI KAPATIRDIM"],["B","İZLEMEYE DEVAM EDERDİM"]],"cta":"Yoruma A ya da B yaz. En çok oy alan yarın olacak","next":"TAKİP ET · BÖLÜM 10: 1 OCAK"}
+]

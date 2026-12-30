@@ -1,0 +1,5 @@
+[
+ {"kind":"cam","name":"c1","dur":12.4,"fadeIn":0.3,"ov":{"cam":"KAMERA 7","place":"-2. KAT KORİDOR","time":"SALI 01:12:40"},
+  "caps":[{"t":0.3,"l1":"DÜNKÜ KAYITTA","l2":"KAÇ KİŞİ VARDI?","d2":0.5,"end":3.5},{"t":3.7,"l1":"BİR","l2":"","end":6.5},{"t":8.6,"l1":"İKİ","l2":"","end":10.8},{"t":10.9,"l1":"AMA İKİSİ DE","l2":"AYNI KİŞİ","d2":0.4}]},
+ {"kind":"end","dur":6,"q1":"İKİSİ DE DENİZ","q2":"SEN KAÇ SAYDIN?","cta":"Sayını yorumlara yaz","next":"BU AKŞAM 21:30 · BÖLÜM 9"}
+]
