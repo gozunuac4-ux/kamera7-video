@@ -1,0 +1,7 @@
+[
+ {"kind":"cam","name":"p1","dur":7,"fadeIn":0.3,"ov":{"cam":"KAMERA 3","place":"-1. KAT KORİDOR","time":"CUMA 02:10:05"},
+  "caps":[{"t":0.3,"l1":"BU KAREYİ","l2":"EZBERLE","d2":0.4,"end":6.2}]},
+ {"kind":"cam","name":"p2","dur":8,"ov":{"cam":"KAMERA 3","place":"-1. KAT KORİDOR","time":"CUMA 02:10:12"},
+  "caps":[{"t":0.8,"l1":"İKİ FARK","l2":"VAR","d2":0.4,"end":7.8}]},
+ {"kind":"end","dur":5.5,"q1":"İKİ FARKI","q2":"BULDUN MU?","cta":"Bulduklarını yorumlara yaz","next":"HER GÜN YENİ KAYIT"}
+]

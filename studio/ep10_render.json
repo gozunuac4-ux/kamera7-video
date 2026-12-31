@@ -1,0 +1,2 @@
+[{"name":"n1","cam":"k7","dur":12,"flicker":{"lamp":2,"t0":6.5,"t1":7.6},"zoom":{"t0":7,"t1":11.5,"fov":34,"look":[0.1,0.9,-9]}},
+ {"name":"n3","cam":"k4","dur":7,"deniz":[[0,-0.2,-8.0]],"denizFace":3.14159,"torch":true}]

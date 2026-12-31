@@ -1,0 +1,8 @@
+[
+ {"kind":"cam","name":"n1","dur":12,"fadeIn":0.3,"ov":{"cam":"KAMERA 7","place":"-2. KAT KORİDOR","time":"CUMARTESİ 02.01 03:40:00"},
+  "caps":[{"t":0.4,"l1":"İZLEMEYE","l2":"DEVAM ETTİM","d2":2.0,"end":5.5},{"t":6.0,"l1":"YARIN","l2":"KİMSE YOK","d2":1.2}]},
+ {"kind":"cam","name":"n3","dur":7,"ov":{"cam":"KAMERA 4","place":"-2. KAT KORİDOR (KUZEY)","time":"CUMA 01.01 03:40:31"},
+  "rapor":{"t":0.4,"lines":["03:40  Yarın da vardiyam var.","Ama kayıtta yokum."],"red":1}},
+ {"kind":"radio","dur":5,"onAt":0.2,"talk":[[0.8,2.4]],"capY":1480,"caps":[{"t":0.8,"l1":"YERİNİ","l2":"BİRİ ALDI","d2":0.6}]},
+ {"kind":"end","dur":8,"q1":"YARIN KAYITTA YOKSUN","q2":"VARDİYAYA GELİR MİYDİN?","opts":[["A","GELİRDİM"],["B","İSTİFA EDERDİM"]],"cta":"Yoruma A ya da B yaz. En çok oy alan yarın olacak","next":"TAKİP ET · BÖLÜM 11 YARIN"}
+]

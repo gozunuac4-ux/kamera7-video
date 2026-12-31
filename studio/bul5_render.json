@@ -1,0 +1,2 @@
+[{"name":"p1","cam":"k3","dur":7,"bucket":{"x":0.35,"z":-6.5,"tipped":false},"blackout":[6.4,7.0]},
+ {"name":"p2","cam":"k3","dur":8,"bucket":{"x":-0.4,"z":-8.2,"tipped":false},"deniz":[[0,0.5,-17.5]],"denizFace":0,"blackout":[0,0.4]}]
