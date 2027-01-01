@@ -1,0 +1,9 @@
+[
+ {"kind":"cam","name":"p1","dur":3,"fadeIn":0.3,"ov":{"cam":"KAMERA 3","place":"-1. KAT KORİDOR","time":"CUMA 02:10:05"},
+  "caps":[{"t":0.3,"l1":"DÜN","l2":"İKİ ŞEY DEĞİŞTİ","d2":0.6}]},
+ {"kind":"cam","name":"q1","dur":5,"ov":{"cam":"KAMERA 3","place":"-1. KAT KORİDOR","time":"CUMA 02:10:12"},
+  "caps":[{"t":0.3,"l1":"1","l2":"KOVA YER DEĞİŞTİRDİ","d2":0.5}]},
+ {"kind":"cam","name":"q2","dur":5,"ov":{"cam":"KAMERA 3","place":"-1. KAT KORİDOR","time":"CUMA 02:10:17"},
+  "caps":[{"t":0.3,"l1":"2","l2":"SONDA BİRİ VAR","d2":0.5}]},
+ {"kind":"end","dur":5.5,"q1":"SEN KAÇINI","q2":"BULDUN?","cta":"Yorumlara yaz","next":"BU AKŞAM 21:30 · BÖLÜM 11"}
+]

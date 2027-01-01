@@ -1,0 +1,2 @@
+[{"name":"q1","cam":"k3","dur":5,"bucket":{"x":-0.4,"z":-8.2,"tipped":false},"deniz":[[0,0.5,-17.5]],"denizFace":0,"zoom":{"t0":0.4,"t1":2.5,"fov":22,"look":[-0.4,0.3,-8.2]}},
+ {"name":"q2","cam":"k3","dur":5,"bucket":{"x":-0.4,"z":-8.2,"tipped":false},"deniz":[[0,0.5,-17.5]],"denizFace":0,"zoom":{"t0":0.4,"t1":2.5,"fov":12,"look":[0.5,1.2,-17.5]}}]

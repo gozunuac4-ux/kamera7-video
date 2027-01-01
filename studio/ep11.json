@@ -1,0 +1,9 @@
+[
+ {"kind":"cam","name":"s1","dur":9,"fadeIn":0.3,"ov":{"cam":"KAMERA 4","place":"-2. KAT KORİDOR (KUZEY)","time":"CUMARTESİ 00:00:12"},
+  "caps":[{"t":0.4,"l1":"VARDİYAYA","l2":"GELDİM","d2":0.8,"end":4.0}],
+  "rapor":{"t":4.3,"lines":["00:00  Vardiyaya geldim.","Kulübede biri vardı."],"red":1}},
+ {"kind":"radio","dur":5,"onAt":0.2,"talk":[[0.8,2.6]],"capY":1480,"caps":[{"t":0.8,"l1":"GEÇ KALDIN","l2":"DENİZ","d2":0.6}]},
+ {"kind":"defter","dur":11,"header":"VARDİYA DEFTERİ – BUGÜN","pre":["01.01  Devir teslim yok."],"textAt":2.8,"text":"02.01  Vardiyaya geldim. Kulübede biri vardı.","wrap":["02.01  Vardiyaya","geldim. Kulübede","biri vardı."],"handSize":104,"textY":680,"redLast":true,"capY":1560,
+  "caps":[{"t":6.2,"l1":"BU SATIRI","l2":"BEN YAZMADIM","d2":0.7}]},
+ {"kind":"end","dur":8,"q1":"KULÜBEDE BİRİ VAR","q2":"SESLENİR MİYDİN?","opts":[["A","SESLENİRDİM"],["B","KAPIYI KİLİTLERDİM"]],"cta":"Yoruma A ya da B yaz. En çok oy alan yarın olacak","next":"TAKİP ET · BÖLÜM 12 YARIN"}
+]
