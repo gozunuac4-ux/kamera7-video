@@ -1,0 +1,2 @@
+[{"name":"ua","cam":"k3","dur":14,"bucket":{"x":0.35,"z":-6.5,"tipped":false}},
+ {"name":"ub","cam":"k3","dur":14,"bucket":{"x":0.35,"z":-6.5,"tipped":true,"yaw":0.6},"deniz2":[0.5,-16.5,0],"off":[{"from":3,"t":0}]}]

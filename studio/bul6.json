@@ -1,0 +1,5 @@
+[
+ {"kind":"split","dur":14,"fadeIn":0.3,"parts":[["ua",{"cam":"KAMERA 3","time":"PAZAR 02:20:00"},"A"],["ub",{"cam":"KAMERA 7","time":"PAZARTESİ 02:20:00"},"B"]],"capY":880,
+  "caps":[{"t":0.3,"l1":"AYNI SANİYE","l2":"3 FARK VAR","d2":0.5,"end":13.5}]},
+ {"kind":"end","dur":5.5,"q1":"ÜÇ FARKI","q2":"BULDUN MU?","cta":"Bulduklarını yorumlara yaz, cevap yarın","next":"HER GÜN YENİ KAYIT"}
+]

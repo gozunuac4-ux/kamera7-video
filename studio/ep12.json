@@ -1,0 +1,8 @@
+[
+ {"kind":"cam","name":"v1","dur":8,"fadeIn":0.3,"ov":{"cam":"KAMERA 4","place":"-2. KAT KORİDOR (KUZEY)","time":"CUMARTESİ 00:02:40"},
+  "caps":[{"t":0.4,"l1":"KİM VAR","l2":"ORADA?","d2":0.6}]},
+ {"kind":"radio","dur":6,"onAt":0.2,"talk":[[0.8,3.2]],"capY":1480,"caps":[{"t":0.8,"l1":"BENİM","l2":"ÖNCEKİ BEKÇİ","d2":0.9}]},
+ {"kind":"cam","name":"v3","dur":7,"ov":{"cam":"KAMERA 7","place":"-2. KAT KORİDOR","time":"PAZAR 00:02:40"},
+  "caps":[{"t":0.5,"l1":"YARIN","l2":"SADECE O VAR","d2":1.2}]},
+ {"kind":"end","dur":8,"q1":"ÖNCEKİ BEKÇİ BURADA","q2":"ADINI SORAR MIYDIN?","opts":[["A","SORARDIM"],["B","TELSİZİ KAPATIRDIM"]],"cta":"Yoruma A ya da B yaz. En çok oy alan yarın olacak","next":"TAKİP ET · BÖLÜM 13 YARIN"}
+]
